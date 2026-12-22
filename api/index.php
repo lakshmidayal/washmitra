@@ -21,7 +21,7 @@
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
 
-  <!-- ===================== A. HEADER ===================== -->
+  <!-- ===================== A. HEADER ============================ -->
   <header class="site-header sticky-top">
     <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
       <div class="container">
